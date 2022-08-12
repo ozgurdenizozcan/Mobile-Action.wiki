@@ -12,6 +12,7 @@ Market Intelligence: Gain current knowledge of the most important metrics in the
 SDK Intelligence: Find the most accurate list of SDK technologies utilized by any app.
 Dozens of top companies like Adobe, Rappi, eBay, Massomo, Yellow Head, and more trust MobileAction to power their mobile growth. MobileAction gives clients access to the highest-ranking keywords, outperforms the competition, saves time on data analysis, and streamlines the creative process.
  
+
 **What is Sor?**
 
 Sor focuses on solving problems to help students unlock their true potential. Experts are helping students to grow their true knowledge and basic skills. They give unique examples and offer invaluable information.
